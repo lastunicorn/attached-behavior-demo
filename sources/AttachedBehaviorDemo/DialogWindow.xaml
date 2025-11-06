@@ -1,0 +1,56 @@
+﻿<Window
+    x:Class="DustInTheWind.AttachedBehaviorDemo.DialogWindow"
+    
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:behaviors="clr-namespace:DustInTheWind.AttachedBehaviorDemo.Behaviors"
+    
+    mc:Ignorable="d"
+    Title="DialogWindow"
+    Height="240"
+    Width="480"
+    ResizeMode="NoResize">
+
+    <DockPanel>
+
+        <Border
+            DockPanel.Dock="Bottom"
+            Background="LightGray"
+            Padding="10">
+
+            <StackPanel
+                Orientation="Horizontal"
+                HorizontalAlignment="Right"
+                Margin="5">
+
+                <Button
+                    x:Name="okButton"
+                    Width="75"
+                    Margin="5"
+                    Content="OK"
+                    behaviors:DialogButtonBehavior.IsOkButton="True" />
+
+                <Button
+                    x:Name="cancelButton"
+                    Width="75"
+                    Margin="5"
+                    Content="Cancel"
+                    behaviors:DialogButtonBehavior.IsCancelButton="True" />
+            </StackPanel>
+        </Border>
+
+        <Grid Margin="20">
+
+            <TextBlock
+                Text="This is a dialog window. Click OK or Cancel to close it."
+                VerticalAlignment="Center"
+                HorizontalAlignment="Center"
+                FontSize="16"
+                TextWrapping="Wrap"/>
+        </Grid>
+
+    </DockPanel>
+
+</Window>

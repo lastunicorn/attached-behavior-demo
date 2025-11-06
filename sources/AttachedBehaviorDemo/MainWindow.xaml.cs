@@ -1,13 +1,5 @@
-﻿using System.Text;
-using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Navigation;
-using System.Windows.Shapes;
+﻿using System.Windows;
+using DustInTheWind.AttachedBehaviorDemo;
 
 namespace AttachedBehaviorDemo;
 
@@ -19,5 +11,17 @@ public partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
+    }
+
+    private void OpenDialog_Click(object sender, RoutedEventArgs e)
+    {
+        DialogWindow dialog = new()
+        {
+            Owner = this,
+            WindowStartupLocation = WindowStartupLocation.CenterOwner
+        };
+        bool? dialogResult = dialog.ShowDialog();
+
+        DialogResult.Text = $"Dialog result: {dialogResult}";
     }
 }
