@@ -25,15 +25,15 @@
                 HorizontalAlignment="Right"
                 Margin="5">
 
+                <!-- This button is transformed into an "Ok" button for the dialog window. -->
                 <Button
-                    x:Name="okButton"
                     Width="75"
                     Margin="5"
                     Content="OK"
                     behaviors:DialogButtonBehavior.IsOkButton="True" />
 
+                <!-- This button is transformed into an "Cancel" button for the dialog window. -->
                 <Button
-                    x:Name="cancelButton"
                     Width="75"
                     Margin="5"
                     Content="Cancel"

@@ -24,7 +24,7 @@ namespace DustInTheWind.AttachedBehaviorDemo.Behaviors;
 /// This class contains attached behaviors for dialog buttons.
 /// When applied on a button, these behaviors set the dialog result of the parent window
 /// </summary>
-public partial class DialogButtonBehavior
+public static partial class DialogButtonBehavior
 {
     public static readonly DependencyProperty IsCancelButtonProperty = DependencyProperty.RegisterAttached(
         "IsCancelButton",

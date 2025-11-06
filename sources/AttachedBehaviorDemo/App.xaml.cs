@@ -1,6 +1,6 @@
 ﻿using System.Windows;
 
-namespace AttachedBehaviorDemo;
+namespace DustInTheWind.AttachedBehaviorDemo;
 
 /// <summary>
 /// Interaction logic for App.xaml
